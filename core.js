@@ -7,7 +7,7 @@
 var globalScope = typeof globalThis !== "undefined" ? globalThis : (typeof this !== "undefined" ? this : {});
 
 globalScope.WuwaCore = (function() {
-  const APP_VERSION = "1.0.2";
+  const APP_VERSION = "1.0.6";
   const SERVICE_BASE = "https://api-wutheringwaves-wuwatappo.kurogames-global.com";
 
   function getOrGenerateCID() {
